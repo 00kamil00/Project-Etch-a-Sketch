@@ -1,0 +1,13 @@
+#container {
+    height: 800px;
+    width: 800px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.grid-square {
+    border: 2px solid black;
+    height: 6.25%;
+    width: 6.25%;
+    box-sizing: border-box;
+}
